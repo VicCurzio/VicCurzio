@@ -1,4 +1,4 @@
-![Victor Roberto Curzio, full-stack developer in La Plata, Argentina: I build management systems that people use every day to work. In production: 200+ contracts, heaviest queries from 3s to 0.6s, a five-person dev team as technical reference.](assets/banner.png)
+![Victor Roberto Curzio, full-stack developer in La Plata, Argentina: I build management systems that people use every day to work. In production: heaviest queries from 3s to 0.6s, a five-person dev team as technical reference.](assets/banner.png)
 
 [Portfolio](https://viccurzio.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/victor-roberto-curzio/) · [victor.curzio@hotmail.com](mailto:victor.curzio@hotmail.com)
 
@@ -18,7 +18,7 @@
 
 **Grupo DELSUD** — technical reference for a five-person team.
 
-I designed a plot-sales management system from scratch (Node, TypeScript, Drizzle; twenty modules covering contracts, collections, cash flow and inflation indexing) and integrated it with the CRM already running in production: two databases, two ORMs, bidirectional sync, no downtime. Fifteen people operate it today, over more than 200 contracts.
+I designed a plot-sales management system from scratch (Node, TypeScript, Drizzle; twenty modules covering contracts, collections, cash flow and inflation indexing) and integrated it with the CRM already running in production: two databases, two ORMs, bidirectional sync, no downtime.
 
 Now I work on the group's internal ERP — ten repositories, one microservice per department. I built the workday time-tracking module end to end, on an immutable append-only log that nobody can edit after the fact. Twenty people across three departments use it.
 
